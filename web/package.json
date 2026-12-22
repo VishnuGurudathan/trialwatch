@@ -1,0 +1,41 @@
+{
+  "name": "trialwatch-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "lint:arch": "depcruise src --config .dependency-cruiser.cjs",
+    "setup": "node scripts/fetch-extension.mjs",
+    "predev": "node scripts/fetch-extension.mjs",
+    "prebuild": "node scripts/fetch-extension.mjs"
+  },
+  "dependencies": {
+    "@codemirror/lang-sql": "6.10.0",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.44.3",
+    "@duckdb/duckdb-wasm": "1.32.0",
+    "@uiw/react-codemirror": "4.25.15",
+    "apache-arrow": "17.0.0",
+    "echarts": "6.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "dependency-cruiser": "18.9.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}

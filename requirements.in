@@ -1,0 +1,4 @@
+# Direct dependencies of the data pipeline (scripts/). Run `make lock` to regenerate requirements.txt with hashes.
+trialmap==0.3.1       # ClinicalTrials.gov v2 client: https://pypi.org/project/trialmap/
+duckdb==2.0.1         # JSON -> Parquet transformation
+truststore==0.10.5    # optional: use the OS certificate store (needed behind TLS-inspecting corporate proxies)

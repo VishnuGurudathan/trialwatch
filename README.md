@@ -1,6 +1,7 @@
 # TrialWatch
 
-**Repository:** [https://github.com/YOUR-USERNAME/trialwatch](https://github.com/YOUR-USERNAME/trialwatch) (placeholder, replace `YOUR-USERNAME` once pushed)
+**Repository:** [https://github.com/VishnuGurudathan/trialwatch](https://github.com/VishnuGurudathan/trialwatch)
+
 
 A clinical-trial registry explorer that runs **entirely in your browser**. The analytics engine is [DuckDB-Wasm](https://duckdb.org/docs/api/wasm/overview.html). There is no analytical backend: the page downloads four small Parquet files (4.1 MB) from static hosting and answers every question with SQL on your own machine.
 
@@ -23,14 +24,12 @@ Public registry data is the kind of data DuckDB is good at: large nested documen
 
 Every number in the app has a **Show SQL** button, and the SQL Playground lets you write your own.
 
-**Inspiration.** The "no server, SQL in the browser" idea comes from [AccessMRF](https://www.accessmrf.com/) and the DuckDB post [AccessMRF: browser healthcare prices](https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices). TrialWatch is an independent learning project and has no affiliation with either. It does not implement their DuckLake approach (see [Limitations](#limitations)).
-
 ## Quick start
 
 You need Node 22+ and Python 3.12+ (or just Docker or Podman for the container route).
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/trialwatch.git
+git clone https://github.com/VishnuGurudathan/trialwatch.git
 cd trialwatch
 make setup     # install Python and web dependencies, fetch the DuckDB Parquet extension (SHA-256 verified)
 make dev       # http://localhost:5173

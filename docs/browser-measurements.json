@@ -1,0 +1,70 @@
+{
+  "chrome": "system Chrome (headless)",
+  "coldStartMsRuns": [
+    1384,
+    1368,
+    1372,
+    1368,
+    1369
+  ],
+  "coldStartMedianMs": 1369,
+  "parquetBytesDownloaded": 4105669,
+  "queries": [
+    {
+      "name": "count(*) over trials",
+      "runs": 7,
+      "medianMs": 5.7,
+      "minMs": 4.2,
+      "maxMs": 19.3
+    },
+    {
+      "name": "filtered count (status + phase)",
+      "runs": 7,
+      "medianMs": 6.5,
+      "minMs": 5.8,
+      "maxMs": 13.7
+    },
+    {
+      "name": "GROUP BY on one column",
+      "runs": 7,
+      "medianMs": 6.3,
+      "minMs": 5.4,
+      "maxMs": 13.2
+    },
+    {
+      "name": "join + GROUP BY (conditions x trials)",
+      "runs": 7,
+      "medianMs": 13.9,
+      "minMs": 12.1,
+      "maxMs": 30.4
+    },
+    {
+      "name": "105k-row table GROUP BY (locations)",
+      "runs": 7,
+      "medianMs": 9.3,
+      "minMs": 7.1,
+      "maxMs": 10.8
+    },
+    {
+      "name": "window functions (per-year running total)",
+      "runs": 7,
+      "medianMs": 7.5,
+      "minMs": 5,
+      "maxMs": 17.3
+    },
+    {
+      "name": "quantile_cont by phase",
+      "runs": 7,
+      "medianMs": 6.7,
+      "minMs": 5.4,
+      "maxMs": 7.8
+    },
+    {
+      "name": "all 7 data-quality counts (FILTER)",
+      "runs": 7,
+      "medianMs": 9.1,
+      "minMs": 7.6,
+      "maxMs": 13.2
+    }
+  ]
+}

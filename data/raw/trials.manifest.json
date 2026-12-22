@@ -1,0 +1,291 @@
+{
+  "source": "ClinicalTrials.gov API v2 (https://clinicaltrials.gov/data-api/about-api)",
+  "client": "trialmap 0.3.1 (https://pypi.org/project/trialmap/)",
+  "api_version": "2.0.5",
+  "api_data_timestamp": "2026-12-18T10:00:05",
+  "extraction_started_utc": "2026-12-21T05:23:05+00:00",
+  "extraction_finished_utc": "2026-12-21T05:23:47+00:00",
+  "requested_limit": 14000,
+  "records_written": 13617,
+  "requested_fields": [
+    "IdentificationModule",
+    "StatusModule",
+    "SponsorCollaboratorsModule",
+    "ConditionsModule",
+    "DesignModule",
+    "ArmsInterventionsModule",
+    "ContactsLocationsModule",
+    "OversightModule",
+    "HasResults"
+  ],
+  "sampling": "stratified by overall status (and start-date era for large statuses); first N results per stratum in API default order; not a random sample",
+  "strata": [
+    {
+      "status": "COMPLETED",
+      "era": "MIN..2004-12-31",
+      "quota": 896,
+      "fetched": 896,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "COMPLETED",
+      "era": "2005-01-01..2009-12-31",
+      "quota": 896,
+      "fetched": 896,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "COMPLETED",
+      "era": "2010-01-01..2014-12-31",
+      "quota": 896,
+      "fetched": 896,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "COMPLETED",
+      "era": "2015-01-01..2019-12-31",
+      "quota": 896,
+      "fetched": 896,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "COMPLETED",
+      "era": "2020-01-01..MAX",
+      "quota": 896,
+      "fetched": 896,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "RECRUITING",
+      "era": "MIN..2004-12-31",
+      "quota": 504,
+      "fetched": 320,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "RECRUITING",
+      "era": "2005-01-01..2009-12-31",
+      "quota": 504,
+      "fetched": 319,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "RECRUITING",
+      "era": "2010-01-01..2014-12-31",
+      "quota": 504,
+      "fetched": 504,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "RECRUITING",
+      "era": "2015-01-01..2019-12-31",
+      "quota": 504,
+      "fetched": 504,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "RECRUITING",
+      "era": "2020-01-01..MAX",
+      "quota": 504,
+      "fetched": 504,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "UNKNOWN",
+      "era": "MIN..2004-12-31",
+      "quota": 364,
+      "fetched": 364,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "UNKNOWN",
+      "era": "2005-01-01..2009-12-31",
+      "quota": 364,
+      "fetched": 364,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "UNKNOWN",
+      "era": "2010-01-01..2014-12-31",
+      "quota": 364,
+      "fetched": 364,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "UNKNOWN",
+      "era": "2015-01-01..2019-12-31",
+      "quota": 364,
+      "fetched": 364,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "UNKNOWN",
+      "era": "2020-01-01..MAX",
+      "quota": 364,
+      "fetched": 364,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "TERMINATED",
+      "era": "MIN..2004-12-31",
+      "quota": 308,
+      "fetched": 308,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "TERMINATED",
+      "era": "2005-01-01..2009-12-31",
+      "quota": 308,
+      "fetched": 308,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "TERMINATED",
+      "era": "2010-01-01..2014-12-31",
+      "quota": 308,
+      "fetched": 308,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "TERMINATED",
+      "era": "2015-01-01..2019-12-31",
+      "quota": 308,
+      "fetched": 308,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "TERMINATED",
+      "era": "2020-01-01..MAX",
+      "quota": 308,
+      "fetched": 308,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "ACTIVE_NOT_RECRUITING",
+      "era": "MIN..2004-12-31",
+      "quota": 238,
+      "fetched": 182,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "ACTIVE_NOT_RECRUITING",
+      "era": "2005-01-01..2009-12-31",
+      "quota": 238,
+      "fetched": 238,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "ACTIVE_NOT_RECRUITING",
+      "era": "2010-01-01..2014-12-31",
+      "quota": 238,
+      "fetched": 238,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "ACTIVE_NOT_RECRUITING",
+      "era": "2015-01-01..2019-12-31",
+      "quota": 238,
+      "fetched": 238,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "ACTIVE_NOT_RECRUITING",
+      "era": "2020-01-01..MAX",
+      "quota": 238,
+      "fetched": 238,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "NOT_YET_RECRUITING",
+      "era": "all",
+      "quota": 770,
+      "fetched": 770,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "WITHDRAWN",
+      "era": "all",
+      "quota": 700,
+      "fetched": 700,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "SUSPENDED",
+      "era": "all",
+      "quota": 420,
+      "fetched": 420,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "ENROLLING_BY_INVITATION",
+      "era": "all",
+      "quota": 420,
+      "fetched": 420,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "NO_LONGER_AVAILABLE",
+      "era": "all",
+      "quota": 49,
+      "fetched": 49,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "AVAILABLE",
+      "era": "all",
+      "quota": 49,
+      "fetched": 49,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "APPROVED_FOR_MARKETING",
+      "era": "all",
+      "quota": 49,
+      "fetched": 49,
+      "duplicates_skipped": 0,
+      "error": null
+    },
+    {
+      "status": "TEMPORARILY_NOT_AVAILABLE",
+      "era": "all",
+      "quota": 35,
+      "fetched": 35,
+      "duplicates_skipped": 0,
+      "error": null
+    }
+  ],
+  "file": "trials.jsonl",
+  "file_bytes": 60546234,
+  "file_sha256": "69dbba9f73e762ed124c2edbbd7bfdb1dbebfdc505844190a29c474333a43764"
+}

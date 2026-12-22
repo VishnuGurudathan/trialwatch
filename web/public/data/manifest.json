@@ -1,0 +1,266 @@
+{
+  "generated_utc": "2026-12-21T05:24:23+00:00",
+  "source": "ClinicalTrials.gov API v2 (https://clinicaltrials.gov/data-api/about-api)",
+  "client": "trialmap 0.3.1 (https://pypi.org/project/trialmap/)",
+  "api_version": "2.0.5",
+  "api_data_timestamp": "2026-12-18T10:00:05",
+  "extraction_utc": "2026-12-21T05:23:47+00:00",
+  "sampling": "stratified by overall status (and start-date era for large statuses); first N results per stratum in API default order; not a random sample",
+  "raw": {
+    "file": "trials.jsonl",
+    "records": 13617,
+    "bytes": 60546234,
+    "sha256": "69dbba9f73e762ed124c2edbbd7bfdb1dbebfdc505844190a29c474333a43764"
+  },
+  "parquet": {
+    "compression": "zstd",
+    "tables": {
+      "trials": {
+        "file": "trials.parquet",
+        "rows": 13617,
+        "bytes": 1827070,
+        "sha256": "aff621aaec670487c0a95cfb7bbcb7407cdf26facbebe8f1f01394d4d26346c8",
+        "row_group_size": 2048,
+        "columns": [
+          {
+            "name": "nct_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "brief_title",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "official_title",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "organization",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "organization_class",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "study_type",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "phases",
+            "type": "VARCHAR[]"
+          },
+          {
+            "name": "phase",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "allocation",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "intervention_model",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "primary_purpose",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "masking",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "enrollment_count",
+            "type": "BIGINT"
+          },
+          {
+            "name": "enrollment_type",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "overall_status",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "last_known_status",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "why_stopped",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "lead_sponsor",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "lead_sponsor_class",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "collaborators",
+            "type": "VARCHAR[]"
+          },
+          {
+            "name": "start_date",
+            "type": "DATE"
+          },
+          {
+            "name": "start_date_precision",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "start_date_type",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "primary_completion_date",
+            "type": "DATE"
+          },
+          {
+            "name": "primary_completion_date_precision",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "primary_completion_date_type",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "completion_date",
+            "type": "DATE"
+          },
+          {
+            "name": "completion_date_precision",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "completion_date_type",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "status_verified_date",
+            "type": "DATE"
+          },
+          {
+            "name": "first_post_date",
+            "type": "DATE"
+          },
+          {
+            "name": "last_update_post_date",
+            "type": "DATE"
+          },
+          {
+            "name": "results_first_post_date",
+            "type": "DATE"
+          },
+          {
+            "name": "has_results",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "is_fda_regulated_drug",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "is_fda_regulated_device",
+            "type": "BOOLEAN"
+          }
+        ]
+      },
+      "trial_conditions": {
+        "file": "trial_conditions.parquet",
+        "rows": 26658,
+        "bytes": 232163,
+        "sha256": "e332f8c906db01dfbb45f4db2837c55edc222885fedef227af97714c153f7e29",
+        "row_group_size": 20000,
+        "columns": [
+          {
+            "name": "nct_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "ordinal",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "trial_interventions": {
+        "file": "trial_interventions.parquet",
+        "rows": 22913,
+        "bytes": 379982,
+        "sha256": "775232856442ebf8737a4c8973ee5375351acc08900bd0bbf0d15bd15d944fae",
+        "row_group_size": 20000,
+        "columns": [
+          {
+            "name": "nct_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "intervention_type",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "intervention_name",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "other_names",
+            "type": "VARCHAR[]"
+          }
+        ]
+      },
+      "trial_locations": {
+        "file": "trial_locations.parquet",
+        "rows": 105636,
+        "bytes": 1666454,
+        "sha256": "7b97e8149c90668eb58e7621b3963edd42b18bee210ebc0dc1beac8ebd695cad",
+        "row_group_size": 20000,
+        "columns": [
+          {
+            "name": "nct_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "facility",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "city",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "state",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "country",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "location_status",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "latitude",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "longitude",
+            "type": "DOUBLE"
+          }
+        ]
+      }
+    }
+  },
+  "excluded_on_purpose": [
+    "location and central contacts (names, emails, phones)",
+    "overall officials",
+    "responsible party person names",
+    "full results section"
+  ]
+}

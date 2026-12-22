@@ -1,0 +1,60 @@
+{
+  "raw_jsonl_bytes": 60546234,
+  "rows": 13617,
+  "variants": [
+    {
+      "name": "sorted_uncompressed_rg2048",
+      "codec": "uncompressed",
+      "row_group_size": 2048,
+      "bytes": 5117221,
+      "row_groups": 7,
+      "row_groups_skippable_by_stats": 5,
+      "median_filter_query_ms": 1.53
+    },
+    {
+      "name": "sorted_snappy_rg2048",
+      "codec": "snappy",
+      "row_group_size": 2048,
+      "bytes": 2756678,
+      "row_groups": 7,
+      "row_groups_skippable_by_stats": 5,
+      "median_filter_query_ms": 1.61
+    },
+    {
+      "name": "sorted_zstd_rg2048",
+      "codec": "zstd",
+      "row_group_size": 2048,
+      "bytes": 1827070,
+      "row_groups": 7,
+      "row_groups_skippable_by_stats": 5,
+      "median_filter_query_ms": 1.45
+    },
+    {
+      "name": "unsorted_zstd_rg2048",
+      "codec": "zstd",
+      "row_group_size": 2048,
+      "bytes": 1951058,
+      "row_groups": 7,
+      "row_groups_skippable_by_stats": 0,
+      "median_filter_query_ms": 1.53
+    },
+    {
+      "name": "sorted_zstd_rg512",
+      "codec": "zstd",
+      "row_group_size": 512,
+      "bytes": 1827070,
+      "row_groups": 7,
+      "row_groups_skippable_by_stats": 5,
+      "median_filter_query_ms": 1.36
+    },
+    {
+      "name": "sorted_zstd_rg122880",
+      "codec": "zstd",
+      "row_group_size": 122880,
+      "bytes": 1587676,
+      "row_groups": 1,
+      "row_groups_skippable_by_stats": 0,
+      "median_filter_query_ms": 0.98
+    }
+  ]
+}

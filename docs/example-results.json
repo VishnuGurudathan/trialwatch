@@ -1,0 +1,110 @@
+[
+  {
+    "id": "status-counts",
+    "rows": 13,
+    "ms": 22.8,
+    "firstRow": "COMPLETED 4,480 32.9"
+  },
+  {
+    "id": "study-types",
+    "rows": 3,
+    "ms": 6.4,
+    "firstRow": "INTERVENTIONAL 9,491 1,499 7,992"
+  },
+  {
+    "id": "top-conditions",
+    "rows": 20,
+    "ms": 31.5,
+    "firstRow": "Breast Cancer 283 102"
+  },
+  {
+    "id": "top-sponsors",
+    "rows": 20,
+    "ms": 19,
+    "firstRow": "National Cancer Institute (NCI) 200 1.5"
+  },
+  {
+    "id": "phases",
+    "rows": 9,
+    "ms": 6.3,
+    "firstRow": "Not Applicable 4,203"
+  },
+  {
+    "id": "countries",
+    "rows": 25,
+    "ms": 10.7,
+    "firstRow": "United States 5,500 59,434"
+  },
+  {
+    "id": "missing-fields",
+    "rows": 1,
+    "ms": 30.6,
+    "firstRow": "13,617 0 210 910 0 10 1,424"
+  },
+  {
+    "id": "old-verification",
+    "rows": 4,
+    "ms": 8.9,
+    "firstRow": "1. within 12 months 3,708"
+  },
+  {
+    "id": "no-results",
+    "rows": 6,
+    "ms": 6.5,
+    "firstRow": "OTHER_GOV 82 78 95.1"
+  },
+  {
+    "id": "date-inconsistency",
+    "rows": 1,
+    "ms": 14,
+    "firstRow": "0 1 531 13,617"
+  },
+  {
+    "id": "trials-per-year",
+    "rows": 36,
+    "ms": 9.7,
+    "firstRow": "1,995 34 34 "
+  },
+  {
+    "id": "duration-by-phase",
+    "rows": 8,
+    "ms": 6.3,
+    "firstRow": "Phase 1 / Phase 2 395 45 167.6"
+  },
+  {
+    "id": "status-pivot",
+    "rows": 13,
+    "ms": 14.3,
+    "firstRow": "ACTIVE_NOT_RECRUITING 0 737 397"
+  },
+  {
+    "id": "collaborators",
+    "rows": 20,
+    "ms": 8.2,
+    "firstRow": "National Cancer Institute (NCI) 483"
+  },
+  {
+    "id": "sponsor-variants",
+    "rows": 1,
+    "ms": 23.8,
+    "firstRow": "rodney a white md 2 [\"Rodney A. White, M.D.\",\"Rodney A. White, MD\"]"
+  },
+  {
+    "id": "parquet-metadata",
+    "rows": 7,
+    "ms": 7.5,
+    "firstRow": "0 2,048 ZSTD ACTIVE_NOT_RECRUITING COMPLETED 129 121"
+  },
+  {
+    "id": "explain-analyze",
+    "rows": 1,
+    "ms": 8.4,
+    "firstRow": "analyzed_plan ┌─────────────────────────────────────┐ │┌───────────────────────────────────┐│ ││ Query Profiling Information ││ │└──────────────────────────────"
+  },
+  {
+    "id": "summarize",
+    "rows": 36,
+    "ms": 68.3,
+    "firstRow": "nct_id VARCHAR NCT00000119 NCT08003957 12,274 13,617 0"
+  }
+]
