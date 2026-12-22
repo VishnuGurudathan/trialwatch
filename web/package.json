@@ -19,7 +19,7 @@
     "@codemirror/view": "6.44.3",
     "@duckdb/duckdb-wasm": "1.32.0",
     "@uiw/react-codemirror": "4.25.15",
-    "apache-arrow": "17.0.0",
+    "apache-arrow": "21.2.0",
     "echarts": "6.1.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
