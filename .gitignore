@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.DS_Store
+.env
+web/test-results/
+web/playwright-report/
+# 60 MB raw download: regenerate with `make data`. The fetch manifest is kept (it records provenance).
+data/raw/*.jsonl
+data/raw/*.tmp
+# Verified and re-downloaded by `npm run setup` (see web/extensions.lock.json).
+web/public/extensions/

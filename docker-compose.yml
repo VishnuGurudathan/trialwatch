@@ -1,0 +1,70 @@
+# TrialWatch
+#   docker compose up --build web                       -> http://localhost:8080  (the app)
+#   make data   (or the two commands below)             -> rebuild the dataset
+#   docker compose --profile data run --rm fetch
+#   docker compose --profile data run --rm transform
+name: trialwatch
+
+# Applied to every service: least privilege by default.
+x-hardening: &hardening
+  read_only: true                     # root filesystem is immutable; writable paths are explicit
+  cap_drop: [ALL]                     # no Linux capabilities
+  security_opt: ["no-new-privileges:true"]
+  pids_limit: 128
+  tmpfs: ["/tmp:rw,noexec,nosuid,size=64m"]
+
+services:
+  web:
+    <<: *hardening
+    build: { context: ., dockerfile: deploy/web.Dockerfile }
+    image: trialwatch-web:local
+    ports: ["127.0.0.1:8080:8080"]    # loopback only; put a TLS proxy in front to expose it
+    mem_limit: 256m
+    cpus: 0.5
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+
+  # Step 1: the ONLY service with internet access. Writes raw JSONL, nothing else.
+  fetch:
+    <<: *hardening
+    profiles: ["data"]
+    build: { context: ., dockerfile: deploy/pipeline.Dockerfile }
+    image: trialwatch-pipeline:local
+    user: "${HOST_UID:-10001}:${HOST_GID:-10001}"
+    command: ["scripts/fetch_trials.py", "--limit", "${TRIALWATCH_LIMIT:-14000}", "--out", "/data/raw/trials"]
+    volumes: ["./data/raw:/data/raw"]
+    environment:
+      # Behind a TLS-inspecting proxy, mount your corporate CA bundle and set SSL_CERT_FILE to it.
+      SSL_CERT_FILE: ${SSL_CERT_FILE:-}
+    mem_limit: 512m
+    cpus: 1
+
+  # Step 2: parses the downloaded (untrusted) JSON with NO network at all. Reads raw read-only.
+  transform:
+    <<: *hardening
+    profiles: ["data"]
+    build: { context: ., dockerfile: deploy/pipeline.Dockerfile }
+    image: trialwatch-pipeline:local
+    user: "${HOST_UID:-10001}:${HOST_GID:-10001}"
+    network_mode: none
+    command: ["scripts/transform_data.py", "--raw", "/data/raw/trials.jsonl", "--out-dir", "/out"]
+    volumes:
+      - ./data/raw:/data/raw:ro
+      - ./web/public/data:/out
+    mem_limit: 2g
+    cpus: 2
+
+  # Development with hot reload (not hardened like `web`: it needs a writable source tree).
+  dev:
+    profiles: ["dev"]
+    image: node:22-alpine
+    working_dir: /app
+    user: "node"
+    command: ["sh", "-c", "npm ci --ignore-scripts && npm run dev -- --host 0.0.0.0"]
+    volumes: ["./web:/app"]
+    ports: ["127.0.0.1:5173:5173"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

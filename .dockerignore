@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+**/node_modules
+**/__pycache__
+web/dist
+web/test-results
+web/playwright-report
+data/raw
+docs
+experiments
+*.md
+.env
+.env.*
