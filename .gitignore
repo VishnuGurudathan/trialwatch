@@ -1,7 +1,12 @@
 .venv/
+.pytest_cache/
+.ruff_cache/
 node_modules/
 dist/
 __pycache__/
+.coverage
+coverage.xml
+htmlcov/
 .DS_Store
 .env
 web/test-results/
