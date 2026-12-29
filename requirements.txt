@@ -49,15 +49,11 @@ platformdirs==4.16.0 \
     --hash=sha256:95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef \
     --hash=sha256:b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18
     # via trialmap
-trialmap==0.3.1 \
-    --hash=sha256:71538fdbd8e0634ac2fb32bf194e93e3f254d3dfd5513a2a33d4862f89cfa65a \
-    --hash=sha256:e10e7220b5c16ee87b9116780d8cd6c67addae8a95b61e2b1ec0ff5912f33706
+trialmap==0.4.0 \
+    --hash=sha256:27e97804e4fcf1040305ce966db57f05445e658c4f2ac3214402923be974821d \
+    --hash=sha256:a40d9b1f49450dca798861f59dde10d514b9bbe63d75f296e09ede6a9216acb9
     # via -r requirements.in
 truststore==0.10.5 \
     --hash=sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd \
     --hash=sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c
     # via -r requirements.in
-typing-extensions==4.16.0 \
-    --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
-    --hash=sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5
-    # via anyio
